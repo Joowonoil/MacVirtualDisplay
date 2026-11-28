@@ -130,6 +130,12 @@ For text input, keep the Fold software keyboard in its English layout. Switch th
 
 Directly sending precomposed Korean text from the Android keyboard may not work correctly with the macOS Sunshine host.
 
+## Magic Keyboard trackpad and touch input on iPad
+
+On macOS 27.2 or later, the trackpad on an iPad Magic Keyboard works like a Mac trackpad. The Mac recognizes scrolling and multi-touch gestures directly, and touches on the iPad screen act as touch input on the Mac.
+
+Confirmed with an iPad Pro 11-inch, Magic Keyboard, and Moonlight on macOS 27.2.1.
+
 ## Local and remote networking
 
 Tailscale is not required when both devices can reach each other on the same local network. It is recommended for access from outside the home instead of exposing Sunshine through public port forwarding.

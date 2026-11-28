@@ -24,7 +24,12 @@
 </p>
 
 <p align="center">
-  <img src="assets/fold8-display-settings.webp" width="760" alt="Galaxy Z Fold8 showing the device-matched Mac display profile in macOS System Settings">
+  <strong>“On macOS 27.2 or later, the iPad Magic Keyboard trackpad and touchscreen are fully supported—just like on a MacBook.”</strong>
+</p>
+
+<p align="center">
+  <img src="assets/fold8-display-settings.webp" width="62%" alt="Galaxy Z Fold8 showing the device-matched Mac display profile in macOS System Settings">
+  <img src="assets/ipad-magic-keyboard.webp" width="35%" alt="iPad Pro with Magic Keyboard controlling a Mac remotely with its trackpad and touchscreen">
 </p>
 
 > This is the official release, documentation, and issue-tracking repository for Mac Virtual Display. The application is proprietary; its source code is not published here.
@@ -70,11 +75,17 @@ Each profile stays separate so every client can use its own native aspect ratio 
   </tr>
   <tr>
     <td><img src="assets/fold8-live-portrait.webp" alt="Galaxy Z Fold8 running the Mac display profile from a portrait angle" width="100%"></td>
-    <td><img src="assets/fold8-live-angle.webp" alt="Galaxy Z Fold8 running the Mac display profile from a landscape angle" width="100%"></td>
+    <td><img src="assets/ipad-magic-keyboard.webp" alt="iPad Pro with Magic Keyboard controlling a Mac remotely with its trackpad and touchscreen" width="100%"></td>
   </tr>
   <tr>
     <td align="center"><strong>Galaxy Z Fold8</strong><br>Portrait-angle device view</td>
-    <td align="center"><strong>Galaxy Z Fold8</strong><br>Landscape-angle device view</td>
+    <td align="center"><strong>iPad Pro 11-inch + Magic Keyboard</strong><br>Trackpad and touch on macOS 27.2+</td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center"><img src="assets/fold8-live-angle.webp" alt="Galaxy Z Fold8 running the Mac display profile from a landscape angle" width="50%"></td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center"><strong>Galaxy Z Fold8</strong><br>Landscape-angle device view</td>
   </tr>
 </table>
 
@@ -87,6 +98,10 @@ Create a crisp device-matched macOS workspace without depending on an always-on 
 ### One-Click Profile Control
 
 Choose a profile and turn its virtual display on or off directly from the menu bar.
+
+### iPad Magic Keyboard Trackpad and Touch
+
+On macOS 27.2 or later, the trackpad on an iPad Magic Keyboard works like a Mac trackpad. The Mac recognizes scrolling and multi-touch gestures directly, and touches on the iPad screen act as touch input on the Mac.
 
 ### Safe Display-Layout Restore
 
