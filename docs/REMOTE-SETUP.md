@@ -82,7 +82,7 @@ Create the managed display before connecting the streaming client. Virtual displ
 | iPad Pro 11-inch | 2420 × 1668 | Looks like 1210 × 834 | 120 Hz |
 | iPad Pro 13-inch | 2752 × 2064 | Looks like 1376 × 1032 | 120 Hz |
 
-Choose the exact matching profile before turning the display on. Every included profile uses 2× HiDPI scaling at 120 Hz.
+Choose the exact matching profile before turning the display on. Every included profile uses 2× HiDPI scaling at 120 Hz. If your device is not listed, add a custom display in the picker; 60 Hz and larger text are available under Options.
 
 ## Everyday connection order
 

@@ -41,7 +41,10 @@
 > Download only from this repository or the official RamterStudio website. Development builds are not distributed publicly.
 
 <p align="center">
-  <img src="assets/app-interface-picker.png" width="900" alt="Mac Virtual Display menu bar interface with the nine-profile device picker, Sunshine integration, and Tailscale status">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/app-interface-picker-dark.png">
+    <img src="assets/app-interface-picker.png" width="900" alt="Mac Virtual Display menu bar interface with the device picker, custom display and display options, Sunshine status, and Tailscale status">
+  </picture>
 </p>
 
 ## Why Mac Virtual Display?
@@ -65,6 +68,8 @@ Mac Virtual Display creates tested HiDPI profiles for remote devices and keeps t
 | **iPad Pro 13-inch** | 2752 × 2064 | Looks like 1376 × 1032 | 120 Hz |
 
 Each profile stays separate so every client can use its own native aspect ratio and HiDPI workspace.
+
+Is your device not listed? Add a custom display with your own resolution, with or without HiDPI.
 
 ## Real-world Setups
 
@@ -103,6 +108,10 @@ Create a crisp device-matched macOS workspace without depending on an always-on 
 
 Choose a profile and turn its virtual display on or off directly from the menu bar.
 
+### Custom Displays and Display Options
+
+Add your own resolution next to the included profiles. Each display can run at 120 Hz or 60 Hz, use larger text, and either become the main display or stay an extended one.
+
 ### iPad Magic Keyboard Trackpad and Touch
 
 On macOS 27.2 or later, the trackpad on an iPad Magic Keyboard works like a Mac trackpad. The Mac recognizes scrolling and multi-touch gestures directly, and touches on the iPad screen act as touch input on the Mac.
@@ -111,9 +120,21 @@ On macOS 27.2 or later, the trackpad on an iPad Magic Keyboard works like a Mac 
 
 The app saves the existing display arrangement before activation and restores it when the managed display is turned off or the app quits.
 
+### Only-Display Warning
+
+If the virtual display is the only display, as on a closed-lid Mac, the app asks before turning it off or quitting so remote access is not cut off by accident.
+
+### Open at Login
+
+Start the app when you log in and, if you want, turn the last display back on. This works after you log in to macOS.
+
+### Shortcuts Actions
+
+Turn On Display, Turn Off Display, Toggle Display, and Get Display Status are available in the Shortcuts app.
+
 ### Optional Sunshine Integration
 
-When enabled, Mac Virtual Display coordinates Sunshine with the selected virtual display, restores the previous Sunshine output setting afterward, and stops only the Sunshine process it started.
+When enabled, Mac Virtual Display coordinates Sunshine with the selected virtual display, restores the previous Sunshine output setting afterward, and stops only the Sunshine process it started. The menu shows whether Sunshine is running and tells you if it could not be restarted for the new display.
 
 ### Read-Only Tailscale Status
 
