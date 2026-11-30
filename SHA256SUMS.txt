@@ -1,2 +1,2 @@
-4a55f0bac2c0a05867526d1f2bbedffb27e388b84c8e2fc4445689ec7873d730  MacVirtualDisplay-1.2.0.dmg
-59cb85b037c6496b8e16e81f387d5afbd28f77ae9ea99c8684899caac7da2ad3  MacVirtualDisplay-1.2.0.zip
+6520e9c2ac9e3ce118f1b2282eec42b4308e1f6e7adde1d5d3a6c68367e6cbb0  MacVirtualDisplay-1.2.1.dmg
+93fe094c0e60d795749e01ef032e57abfb0ac838658b6310f4815a168ff3cc3a  MacVirtualDisplay-1.2.1.zip
