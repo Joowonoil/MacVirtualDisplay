@@ -24,6 +24,10 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/sponsors/Joowonoil"><img src="assets/sponsor-hamster.svg" alt="Feed the hamster: sponsor the developer on GitHub Sponsors" height="74"></a>
+</p>
+
+<p align="center">
   <strong>“On macOS 27.2 or later, the iPad Magic Keyboard trackpad and touchscreen are fully supported—just like on a MacBook.”</strong>
 </p>
 

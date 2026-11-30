@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="272" height="74" viewBox="0 0 272 74" role="img" aria-labelledby="t">
+  <title id="t">Feed the hamster: sponsor the developer on GitHub Sponsors</title>
+  <style>
+    .shadow { fill: #2B2523; }
+    .pill { fill: #F4EFE9; stroke: #2B2523; stroke-width: 2.5; }
+    .body { fill: #F2B878; stroke: #2B2523; stroke-width: 11; stroke-linejoin: round; stroke-linecap: round; }
+    .belly { fill: #FBE2BF; }
+    .arc { fill: none; stroke: #2B2523; stroke-width: 8.5; stroke-linecap: round; }
+    .paw { fill: #F2B878; stroke: #2B2523; stroke-width: 8.5; stroke-linecap: round; stroke-linejoin: round; }
+    .face { fill: #2B2523; }
+    .nose { fill: #EE7FA8; }
+    .blush { fill: #EE7FA8; opacity: .42; }
+    .seed { fill: #3A322D; stroke: #2B2523; stroke-width: 3; stroke-linejoin: round; }
+    .stripe { fill: none; stroke: #FBF3DC; stroke-width: 3.2; stroke-linecap: round; }
+    .held { transform-box: fill-box; transform-origin: center bottom; animation: nibble 5s ease-in-out infinite; }
+    .title { font: 700 16px -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif; fill: #2B2523; letter-spacing: -0.16px; }
+    .detail { font: 600 11.5px -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif; fill: #2B2523; opacity: .7; }
+    @keyframes nibble {
+      0%, 12%, 100% { transform: translateY(0) rotate(0); }
+      2%, 6%, 10% { transform: translateY(-3px) rotate(4deg); }
+      4%, 8% { transform: translateY(0) rotate(0); }
+    }
+    @media (prefers-color-scheme: dark) { .shadow { fill: #FFFFFF; opacity: .32; } }
+    @media (prefers-reduced-motion: reduce) { .held { animation: none; } }
+  </style>
+  <rect class="shadow" x="7" y="19" width="258" height="51" rx="25.5"/>
+  <rect class="pill" x="3" y="15" width="258" height="51" rx="25.5"/>
+  <g transform="translate(15 6) scale(.259) translate(-14 8)">
+    <path class="body" d="M89,18 C80,13 75,1 66,2 C55,1 52,18 58,33 C48,41 41,50 38,62 C35,72 34,82 33,90 C30,107 25,132 27,151 C27,168 32,181 44,189 C41,192 33,195 32,199 C31,205 48,206 55,202 C59,200 60,195 62,192 C77,194 103,194 119,192 C123,199 123,204 135,205 C144,207 151,205 148,200 C146,196 140,192 138,190 C154,181 162,164 163,146 C165,128 159,108 155,89 C152,71 147,55 137,43 C144,33 149,17 142,11 C136,5 123,11 116,18 C108,19 99,19 89,18 Z"/>
+    <ellipse class="belly" cx="96" cy="152" rx="40" ry="33"/>
+    <circle class="blush" cx="57" cy="84" r="9"/>
+    <circle class="blush" cx="136" cy="85" r="9"/>
+    <path class="arc" d="M53,87 C60,93 68,103 81,104"/>
+    <path class="arc" d="M110,105 C123,105 133,96 138,88"/>
+    <ellipse class="face" cx="79" cy="61" rx="7.7" ry="9.2"/>
+    <ellipse class="face" cx="119" cy="64" rx="7.1" ry="8.8"/>
+    <path class="nose" d="M88,88 C88,83 104,84 105,88 C105,92 100,97 97,97 C94,97 89,92 88,88 Z"/>
+    <g class="held">
+      <path class="seed" d="M96,92 C111,103 113,126 96,139 C79,126 81,103 96,92 Z"/>
+      <path class="stripe" d="M91,104 C88,113 88,121 92,130"/>
+      <path class="stripe" d="M101,104 C104,113 104,121 100,130"/>
+    </g>
+    <path class="paw" d="M73,120 C78,132 88,138 91,128"/>
+    <path class="paw" d="M117,120 C111,132 102,138 100,128"/>
+  </g>
+  <text class="title" x="76" y="38">Feed the hamster</text>
+  <text class="detail" x="76" y="53">one sunflower seed at a time</text>
+</svg>
