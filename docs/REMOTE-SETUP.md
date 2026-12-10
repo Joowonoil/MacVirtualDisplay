@@ -57,16 +57,22 @@ Connect the host Mac by Ethernet whenever possible. This removes one wireless li
 
 ## 4. Create and pair the remote display
 
-1. Open Mac Virtual Display and select the profile that matches the client.
-2. Enable **Sunshine integration** if you want the app to coordinate Sunshine and select the managed display automatically.
-3. Click **Turn On** and wait for the device-matched display to become active.
+1. Open Mac Virtual Display. For manual setup, select the profile that matches your device.
+2. If you are turning on the display yourself, you can enable **Sunshine integration** to stream that display.
+3. Click **Turn On** for manual setup, or select **Turn On When a Device Connects** on the Sunshine card for automatic activation.
 4. In Artemis or Moonlight, choose **Add PC manually** when the Mac is not discovered automatically.
 5. Enter the Mac's Tailscale IP for remote use, or its local IP for local-only use.
 6. Select the Mac. The client displays a four-digit PIN.
 7. On the Mac, open Sunshine's Web UI, go to **PIN**, enter the code and a recognizable device name, then submit it.
 8. Return to the client and open **Desktop**.
 
-Create the managed display before connecting the streaming client. Virtual display identifiers can change whenever a display is recreated; Sunshine integration resolves the current display for you.
+### Turn on automatically when you connect
+
+Install Sunshine, leave Mac Virtual Display running, and select **Turn On When a Device Connects** on the Sunshine card. When you open **Desktop** from Moonlight or Artemis, a display sized for your device turns on and becomes the Mac's main display. The first connection shows an error in the client while the display gets ready. Connect again to start streaming.
+
+When you disconnect, the Mac's main display returns immediately. Reconnect within one minute to continue the same session. Otherwise the device's display turns off. Choose **Quit** in the client to turn it off immediately. Displays you turned on yourself stay on.
+
+Sunshine stays running in the background while the option is on.
 
 ### Included display profiles
 
@@ -82,15 +88,15 @@ Create the managed display before connecting the streaming client. Virtual displ
 | iPad Pro 11-inch | 2420 × 1668 | Looks like 1210 × 834 | 120 Hz |
 | iPad Pro 13-inch | 2752 × 2064 | Looks like 1376 × 1032 | 120 Hz |
 
-Choose the exact matching profile before turning the display on. Every included profile uses 2× HiDPI scaling at 120 Hz. If your device is not listed, add a custom display in the picker; 60 Hz and larger text are available under Options.
+For manual setup, choose the matching profile or add a custom display in the picker. The included profiles default to 2× HiDPI at 120 Hz. Under Options, you can choose 60 Hz, use larger text, or keep your current main display.
 
 ## Everyday connection order
 
-1. Open Mac Virtual Display and select the profile that matches the client.
-2. Turn on the virtual display.
-3. If Sunshine integration is enabled, let Mac Virtual Display start or coordinate Sunshine and select the managed display.
-4. Connect from Artemis or Moonlight.
-5. When finished, turn off the managed display to restore the previous Mac display layout.
+1. Open Mac Virtual Display. For manual setup, choose a profile and optionally enable **Sunshine integration**.
+2. Click **Turn On** for manual setup, or leave **Turn On When a Device Connects** selected.
+3. Connect from Artemis or Moonlight.
+4. With automatic activation, connect again after the first attempt prepares the display.
+5. Click **Turn Off** for a display you started yourself, or choose **Quit** in the client to end an automatic session.
 
 ## Tested Galaxy Z Fold8 preset
 
@@ -112,7 +118,7 @@ The following Artemis preset was used successfully with the Fold profile:
 | Resolution Scale Factor | 100% |
 | Auto Invert Resolution | Off |
 
-`Use Virtual Display` is intended for compatible host-side virtual-display integrations. Leave it off when Mac Virtual Display has already created the Fold display on macOS.
+`Use Virtual Display` is intended for compatible host-side virtual-display integrations. Leave it off when using Mac Virtual Display for the Fold display.
 
 Network conditions vary. If streaming is unstable, lower the bitrate first while keeping the native resolution and refresh rate.
 
@@ -164,13 +170,15 @@ Clamshell and long-term headless behavior can vary by Mac model and macOS versio
 
 ## Troubleshooting
 
+If a connection stops working, open **Settings → Connection Check** at any time to review Sunshine installation and running status, macOS permissions, the Sunshine web account, paired devices, and Tailscale on one page.
+
 ### The stream opens on the wrong display
 
-Turn the profile off and on again, then reconnect. If Sunshine integration is enabled, Mac Virtual Display will coordinate the current managed display. Display identifiers are not permanent across recreation.
+For a manually started display, turn the profile off, enable **Sunshine integration**, then turn it on again and reconnect. For an automatic session, choose **Quit** in the client, then connect again to start a new session with the device-matched display.
 
 ### Artemis shows 60 FPS after selecting 120 FPS
 
-Check Android or Samsung performance and game-optimization settings. Device-level optimization can limit an app to 60 Hz.
+Check that the Mac Virtual Display profile is set to 120 Hz. Check Android or Samsung performance and game-optimization settings. Device-level optimization can limit an app to 60 Hz.
 
 ### Keyboard input does not reach the Mac
 

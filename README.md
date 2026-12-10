@@ -134,7 +134,23 @@ Turn On Display, Turn Off Display, Toggle Display, and Get Display Status are av
 
 ### Optional Sunshine Integration
 
-When enabled, Mac Virtual Display coordinates Sunshine with the selected virtual display, restores the previous Sunshine output setting afterward, and stops only the Sunshine process it started. The menu shows whether Sunshine is running and tells you if it could not be restarted for the new display.
+For a display you turn on yourself, enable Sunshine integration to stream the selected display. The menu shows whether Sunshine is running. When you turn off the display, the app stops Sunshine only if it started it.
+
+### Turn On When a Device Connects
+
+Select **Turn On When a Device Connects** on the Sunshine card in the menu bar app. When you connect from Moonlight or Artemis, a display sized for your device turns on and becomes the Mac's main display. On the first connection, the client shows an error while the display gets ready. Connect again to start streaming.
+
+When you disconnect, the Mac's main display returns immediately. Reconnect within one minute to continue the same session. Otherwise the device's display turns off. Choosing **Quit** in the client turns it off immediately. A display you turned on yourself stays on.
+
+Install Sunshine and keep Mac Virtual Display running. Sunshine stays running in the background while the option is on.
+
+### Connection Check
+
+Open **Settings → Connection Check** any time, including when a connection stops working. One page shows whether Sunshine is installed and running, macOS permissions, the Sunshine web account, paired devices, and Tailscale status.
+
+### Keep Mac Awake
+
+**Keep Mac Awake** in Settings is off by default. Turn it on to prevent idle sleep while a display is on, or while the app is waiting for a device and the Mac is connected to power.
 
 ### Read-Only Tailscale Status
 
@@ -146,11 +162,11 @@ If Sunshine is not detected, the app explains that virtual displays still work i
 
 ## Typical Remote Workflow
 
-1. Select the profile that matches your Fold, Galaxy Tab, iPhone Duo, or iPad.
-2. Turn on the virtual display.
-3. Optionally enable Sunshine integration for Artemis or Moonlight streaming.
-4. Connect from the client device on the local network or through Tailscale.
-5. Turn off the managed display to restore the previous Mac display layout.
+1. For manual setup, select the profile that matches your device and optionally enable Sunshine integration.
+2. Click **Turn On**, or select **Turn On When a Device Connects** on the Sunshine card to let the client turn on a matching display.
+3. Connect from Moonlight or Artemis on the local network or through Tailscale.
+4. With automatic activation, connect again after the first attempt prepares the display.
+5. When finished, click **Turn Off** for a display you started yourself, or choose **Quit** in the client to end an automatic session.
 
 ## Remote Setup Guide
 
@@ -170,7 +186,8 @@ Mac Virtual Display manages the Mac display; Sunshine, Artemis or Moonlight, and
 
 - **macOS 14.0+**
 - Apple silicon Mac
-- Sunshine is optional and required only for Sunshine-compatible streaming clients
+- Sunshine is optional for manual display control and required for compatible streaming clients
+- Turn On When a Device Connects needs Sunshine and Mac Virtual Display running, and keeps Sunshine running while it is on
 - Tailscale is optional for local use and recommended for remote access outside the home network
 
 ## Installation
@@ -185,7 +202,7 @@ Do not download development builds or repackaged copies from third-party sources
 
 ## Privacy
 
-Mac Virtual Display does not include analytics, tracking, or telemetry. Display profiles, layout backups, Sunshine configuration changes, and Tailscale status checks are handled locally on the Mac.
+Mac Virtual Display does not include analytics, tracking, or telemetry. Display profiles, layout backups, Sunshine integration, and Tailscale status checks are handled locally on the Mac.
 
 The app may contact the RamterStudio update feed when update checks are enabled. External links open only after an explicit user action.
 
