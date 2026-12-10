@@ -24,6 +24,10 @@
 </p>
 
 <p align="center">
+  <img src="assets/promo.jpg" alt="Mac Virtual Display: your Mac edge to edge on Galaxy Fold, Galaxy Tab, iPhone Duo and iPad" width="900">
+</p>
+
+<p align="center">
   <a href="https://github.com/sponsors/Joowonoil"><img src="assets/sponsor-hamster.svg" alt="Feed the hamster: sponsor the developer on GitHub Sponsors" height="74"></a>
 </p>
 
